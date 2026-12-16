@@ -1,3 +1,6 @@
+# Taps
+tap "BRO3886/tap"
+
 # CLI tools
 brew "agent-browser" # Headless browser for AI agents
 brew "bat" # `cat` replacement
@@ -11,6 +14,7 @@ brew "fzf" # Fuzzy finder
 brew "gh" # GitHub command-line tool
 brew "git-delta" # Diff pager for `git` and `grep` output
 brew "git" # The Git
+brew "ical" # iCalendar CLI
 brew "libqalculate" # Calculator
 brew "macos-trash" # `rm` replacement with macOS trash support
 brew "mise" # Dependency management for native macOS apps
@@ -18,10 +22,12 @@ brew "mole" # Mac deep cleaner and optimizer
 brew "node" # Fallback Node.js version
 brew "restic" # Incremental backups
 brew "ripgrep" # `grep` replacement
+brew "rust" # Rust programming language
 brew "starship" # Prompt manager
 brew "tlrc" # `man` replacement
 brew "trafilatura" # Download web pages as text or Markdown
 brew "typos-cli" # Fix typos
+brew "xcodegen" # Xcode CLI
 brew "zsh-patina" # Syntax highlighting for zsh
 brew "zsh" # Shell
 
