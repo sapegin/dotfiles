@@ -51,6 +51,7 @@ const OPTIONS = [] as const;
 export type Options = ParsedArgs<typeof OPTIONS>;
 
 const FRONTMATTER_FIELDS = [
+  'acquired',
   'address',
   'aliases',
   'author',
@@ -64,6 +65,7 @@ const FRONTMATTER_FIELDS = [
   'image',
   'keywords',
   'location',
+  'price',
   'published',
   'rating',
   'refs',
