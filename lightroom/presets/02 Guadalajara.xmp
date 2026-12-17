@@ -1,0 +1,139 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="C778FCBC4F844FFDB4DDC8F0CACE361C"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:ShowInPresets="True"
+   crs:ShowInQuickActions="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="19.0.1"
+   crs:Vibrance="+15"
+   crs:Saturation="-27"
+   crs:HueAdjustmentRed="+14"
+   crs:HueAdjustmentOrange="+5"
+   crs:HueAdjustmentYellow="+1"
+   crs:HueAdjustmentGreen="-5"
+   crs:HueAdjustmentAqua="+10"
+   crs:HueAdjustmentBlue="-15"
+   crs:HueAdjustmentPurple="+4"
+   crs:HueAdjustmentMagenta="+10"
+   crs:SaturationAdjustmentRed="-28"
+   crs:SaturationAdjustmentOrange="-14"
+   crs:SaturationAdjustmentYellow="-10"
+   crs:SaturationAdjustmentGreen="-23"
+   crs:SaturationAdjustmentAqua="-25"
+   crs:SaturationAdjustmentBlue="-43"
+   crs:SaturationAdjustmentPurple="-21"
+   crs:SaturationAdjustmentMagenta="-16"
+   crs:LuminanceAdjustmentRed="-52"
+   crs:LuminanceAdjustmentOrange="-29"
+   crs:LuminanceAdjustmentYellow="-17"
+   crs:LuminanceAdjustmentGreen="-11"
+   crs:LuminanceAdjustmentAqua="-6"
+   crs:LuminanceAdjustmentBlue="+3"
+   crs:LuminanceAdjustmentPurple="-2"
+   crs:LuminanceAdjustmentMagenta="+15"
+   crs:SplitToningShadowHue="206"
+   crs:SplitToningShadowSaturation="17"
+   crs:SplitToningHighlightHue="12"
+   crs:SplitToningHighlightSaturation="8"
+   crs:SplitToningBalance="+23"
+   crs:ColorGradeMidtoneHue="2"
+   crs:ColorGradeMidtoneSat="7"
+   crs:ColorGradeShadowLum="+48"
+   crs:ColorGradeMidtoneLum="+28"
+   crs:ColorGradeHighlightLum="+55"
+   crs:ColorGradeBlending="53"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:ShadowTint="-6"
+   crs:RedHue="+11"
+   crs:RedSaturation="+5"
+   crs:GreenHue="-12"
+   crs:GreenSaturation="-7"
+   crs:BlueHue="+1"
+   crs:BlueSaturation="+16"
+   crs:CurveRefineSaturation="100"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">02 Guadalajara</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Raccoon</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:Description>
+
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 4</rdf:li>
+     <rdf:li>26, 24</rdf:li>
+     <rdf:li>57, 57</rdf:li>
+     <rdf:li>101, 102</rdf:li>
+     <rdf:li>158, 157</rdf:li>
+     <rdf:li>207, 201</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>7, 0</rdf:li>
+     <rdf:li>46, 47</rdf:li>
+     <rdf:li>125, 122</rdf:li>
+     <rdf:li>203, 196</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 6</rdf:li>
+     <rdf:li>52, 44</rdf:li>
+     <rdf:li>129, 120</rdf:li>
+     <rdf:li>204, 200</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+   <crs:PointColors>
+    <rdf:Seq>
+     <rdf:li>-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000</rdf:li>
+    </rdf:Seq>
+   </crs:PointColors>
+   <crs:ColorVariance>
+    <rdf:Seq>
+     <rdf:li>-50.000000</rdf:li>
+    </rdf:Seq>
+   </crs:ColorVariance>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

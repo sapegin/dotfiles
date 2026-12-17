@@ -1,0 +1,81 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="3702EEE593B04B8B965537049137919F"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:ShowInPresets="True"
+   crs:ShowInQuickActions="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="19.0.1"
+   crs:Highlights2012="-94"
+   crs:Shadows2012="+19"
+   crs:Whites2012="-50"
+   crs:Blacks2012="0"
+   crs:Texture="-32"
+   crs:Clarity2012="+10"
+   crs:Dehaze="-10"
+   crs:ParametricShadows="+6"
+   crs:ParametricDarks="+55"
+   crs:ParametricLights="+49"
+   crs:ParametricHighlights="-4"
+   crs:ParametricShadowSplit="12"
+   crs:ParametricMidtoneSplit="59"
+   crs:ParametricHighlightSplit="90"
+   crs:CurveRefineSaturation="100"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">01 Treatment: film bright</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Raccoon</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 22</rdf:li>
+     <rdf:li>30, 31</rdf:li>
+     <rdf:li>57, 53</rdf:li>
+     <rdf:li>92, 110</rdf:li>
+     <rdf:li>131, 167</rdf:li>
+     <rdf:li>186, 207</rdf:li>
+     <rdf:li>255, 227</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+
+
+
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

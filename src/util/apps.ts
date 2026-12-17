@@ -29,7 +29,8 @@ export function openApp(app: string, paths: string[] = []): void {
   }
 }
 
-function isAppProcessRunning(name: string): boolean {
+/** True when a process with this exact name is running. */
+export function isAppProcessRunning(name: string): boolean {
   return spawnSync('pgrep', ['-x', name], { stdio: 'ignore' }).status === 0;
 }
 
