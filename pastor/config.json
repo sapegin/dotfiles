@@ -9,7 +9,7 @@
     "fontSize": 17
   },
   "editor": {
-    "bundleId": "dev.zed.Zed",
-    "arguments": ["--reuse"]
+    "bundleId": "com.microsoft.VSCode",
+    "arguments": []
   }
 }
